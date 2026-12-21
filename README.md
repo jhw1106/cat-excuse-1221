@@ -6,6 +6,11 @@
 
 One line: the excuse a cat gave for knocking it over (at most 280 characters), written by `main.py` to `/output/entry.txt`. A promotion, not a crime.
 
+## Why it lands
+
+The cat reframes vandalism as career advancement: the object was not
+destroyed, it was promoted to a more honest position on the floor.
+
 ## Run it
 
 ```sh

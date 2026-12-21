@@ -14,7 +14,7 @@ LINE = (
 
 
 def main():
-    # A promotion, not a crime.
+    # A promotion, not a crime — the cat insists on the distinction.
     assert 1 <= len(LINE) <= 280, len(LINE)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
